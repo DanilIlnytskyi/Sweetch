@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweetch Privacy Policy</title>
+<meta name="description" content="Privacy policy of Sweetch, a local file converter for Windows.">
+<style>
+  :root {
+    --bg: #ffffff; --text: #1b1f24; --muted: #5b6470; --line: #e3e7ec; --accent: #0b63c5; --card: #f5f8fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121417; --text: #e8eaed; --muted: #a0a8b3; --line: #2a2f36; --accent: #6aa8ff; --card: #1a1e23;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121417; --text: #e8eaed; --muted: #a0a8b3; --line: #2a2f36; --accent: #6aa8ff; --card: #1a1e23;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; }
+  a { color: var(--accent); }
+  code { font-family: Consolas, "Cascadia Mono", monospace; font-size: .92em; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); margin: 0 0 20px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .summary p:last-child { margin: 0; }
+  nav.lang { display: flex; gap: 14px; margin: 0 0 24px; font-size: .95rem; }
+  .divider { margin: 56px 0 0; border-top: 3px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Sweetch Privacy Policy</h1>
+<p class="meta">Effective date: December 2, 2026 · Applies to Sweetch 1.0.6 and later</p>
+<nav class="lang" aria-label="Language"><a href="#en">English</a><a href="#uk" hreflang="uk">Українська</a></nav>
+
+<section id="en" lang="en">
+<div class="summary">
+  <p><strong>In short:</strong> Sweetch converts and recognises your files on your own computer. It does not have accounts, does not collect personal data, does not send your files or their contents to us or to anyone else, and contains no advertising, analytics or telemetry.</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p>Sweetch is a Windows application for converting files, recognising text in scans (OCR) and translating documents. It is published by <strong>the Sweetch developer</strong> (“we”). Contact details are in section 10.</p>
+
+<h2>2. Data we collect</h2>
+<p>We do not collect, receive or store any personal data. Sweetch has no user accounts, no sign-in, no advertising, no analytics, no crash reporting and no telemetry. Nothing about you, your device or your use of the app is sent to us.</p>
+
+<h2>3. How your files are processed</h2>
+<p>All processing happens locally on your device:</p>
+<ul>
+  <li><strong>Conversion</strong> of images, audio, video, PDFs, documents, spreadsheets, subtitles and archives uses components installed with Sweetch (for example FFmpeg and Pandoc) or programs already on your computer (Microsoft Word, LibreOffice).</li>
+  <li><strong>Text recognition (OCR)</strong> uses Tesseract OCR, which is installed with Sweetch, or the OCR engine built into Windows. Images are not uploaded anywhere.</li>
+  <li><strong>Translation</strong> uses language models stored on your device and works offline.</li>
+  <li>When Microsoft Word is used to convert a PDF, Sweetch starts a separate hidden Word instance that does not touch documents you have open, and closes it afterwards.</li>
+</ul>
+<p>Sweetch never overwrites your original files. Results are saved next to the original or in the folder you choose. Temporary files created during a conversion are deleted when it finishes.</p>
+
+<h2>4. When Sweetch uses the internet</h2>
+<p>Sweetch connects to the internet only when you ask it to:</p>
+<ul>
+  <li><strong>Web links you drop.</strong> If you drag a web link (http/https) onto Sweetch, it downloads that file directly from the website the link points to, so it can be converted. As with any download, that website receives your IP address and a standard request identifying the app as “Sweetch”. That website’s own privacy policy applies.</li>
+  <li><strong>Optional helper programs.</strong> If you choose to download FFmpeg in Settings, Sweetch downloads it from its publisher (gyan.dev) and checks the file against the published checksum. If you choose “Install” for another helper program (such as LibreOffice or Tesseract OCR), Sweetch opens Windows Package Manager (winget), which downloads the program from its publisher.</li>
+</ul>
+<p>No other network connections are made. Sweetch does not check for updates on its own; updates are delivered by the Microsoft Store.</p>
+
+<h2>5. Data stored on your device</h2>
+<p>Sweetch keeps the following only on your computer. It is never sent to us:</p>
+<ul>
+  <li><strong>Settings</strong> (language, theme, shortcuts, presets, watched folders) in <code>%APPDATA%\Sweetch</code>.</li>
+  <li><strong>An error log</strong> (<code>%APPDATA%\Sweetch\log.txt</code>) that records unexpected errors to help with troubleshooting. Entries may include file names or paths involved in the error. It is never uploaded; you can read or delete it at any time.</li>
+  <li><strong>Downloaded helper programs</strong> in <code>%LOCALAPPDATA%\Sweetch\tools</code>.</li>
+  <li><strong>Screenshots and attachments</strong> you save with Sweetch (for example images dragged from a browser or attachments dragged from Outlook) in <code>Downloads\Sweetch</code>.</li>
+</ul>
+<p>Uninstalling Sweetch removes the program. You can delete the folders above at any time to remove your settings and saved items.</p>
+
+<h2>6. Device features Sweetch uses</h2>
+<ul>
+  <li><strong>Keyboard and mouse.</strong> To open its menu when you press Shift, Ctrl or Alt while dragging a file, and for its keyboard shortcut, Sweetch watches mouse buttons and these keys while it is running. It does not record, store or transmit what you type.</li>
+  <li><strong>Clipboard.</strong> When you use “Extract text”, the recognised text is copied to the clipboard. Sweetch reads the clipboard only when you press its keyboard shortcut with nothing selected in File Explorer: it then takes the copied files or image (for example a Win+Shift+S screenshot, which it saves to <code>Downloads\Sweetch</code>) so you can convert them. It does not monitor the clipboard otherwise.</li>
+  <li><strong>File Explorer.</strong> Sweetch adds a “Sweetch…” item to the right-click menu and reads the files you select or drop.</li>
+  <li><strong>Sharing.</strong> If you use the Share action, Windows shows its standard share window and the files go to the app or person you choose.</li>
+  <li><strong>Start-up.</strong> Sweetch can start with Windows so its menu is ready; you can turn this off in Windows settings.</li>
+</ul>
+
+<h2>7. Sharing with third parties</h2>
+<p>We do not sell, rent, share or transfer any data, because we do not receive any. Third parties are involved only as described in section 4, when you yourself download something from them.</p>
+
+<h2>8. Children</h2>
+<p>Sweetch does not collect personal data from anyone, including children under 13 (or the equivalent age in your country).</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If Sweetch’s handling of data changes, we will update this page and its effective date before the new version is released.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy: <a href="mailto:danil.ilniczkij@gmail.com">danil.ilniczkij@gmail.com</a>.</p>
+</section>
+
+<div class="divider"></div>
+
+<section id="uk" lang="uk">
+<h1>Політика конфіденційності Sweetch</h1>
+<p class="meta">Набуває чинності: 2 грудня 2026 р. · Стосується Sweetch 1.0.6 і новіших версій</p>
+
+<div class="summary">
+  <p><strong>Коротко:</strong> Sweetch конвертує й розпізнає ваші файли на вашому комп’ютері. У програмі немає облікових записів, вона не збирає персональних даних, не надсилає ваші файли чи їхній вміст ні нам, ні комусь іншому і не містить реклами, аналітики чи телеметрії.</p>
+</div>
+
+<h2>1. Хто ми</h2>
+<p>Sweetch — програма для Windows, яка конвертує файли, розпізнає текст у сканах (OCR) і перекладає документи. Видавець — <strong>розробник Sweetch</strong> («ми»). Контакти — у розділі 10.</p>
+
+<h2>2. Які дані ми збираємо</h2>
+<p>Ми не збираємо, не отримуємо й не зберігаємо жодних персональних даних. У Sweetch немає облікових записів, входу, реклами, аналітики, звітів про збої чи телеметрії. Жодна інформація про вас, ваш пристрій або користування програмою нам не надсилається.</p>
+
+<h2>3. Як обробляються ваші файли</h2>
+<p>Уся обробка відбувається локально на вашому пристрої:</p>
+<ul>
+  <li><strong>Конвертація</strong> зображень, аудіо, відео, PDF, документів, таблиць, субтитрів і архівів виконується компонентами, що встановлюються разом із Sweetch (наприклад, FFmpeg і Pandoc), або програмами, які вже є на комп’ютері (Microsoft Word, LibreOffice).</li>
+  <li><strong>Розпізнавання тексту (OCR)</strong> виконує Tesseract OCR, що встановлюється разом із Sweetch, або вбудований у Windows рушій OCR. Зображення нікуди не завантажуються.</li>
+  <li><strong>Переклад</strong> виконують мовні моделі, збережені на вашому пристрої; він працює без інтернету.</li>
+  <li>Для конвертації PDF через Microsoft Word Sweetch запускає окремий прихований екземпляр Word, який не чіпає відкриті вами документи, і закриває його після роботи.</li>
+</ul>
+<p>Sweetch ніколи не перезаписує оригінали. Результати зберігаються поруч з оригіналом або в обраній вами папці. Тимчасові файли видаляються після завершення конвертації.</p>
+
+<h2>4. Коли Sweetch використовує інтернет</h2>
+<p>Sweetch підключається до інтернету лише тоді, коли ви про це просите:</p>
+<ul>
+  <li><strong>Перетягнуті вебпосилання.</strong> Якщо ви перетягуєте на Sweetch посилання (http/https), програма завантажує цей файл безпосередньо з сайту, на який веде посилання, щоб його конвертувати. Як і під час будь-якого завантаження, сайт отримує вашу IP-адресу та стандартний запит, у якому програма названа «Sweetch». Діє політика конфіденційності цього сайту.</li>
+  <li><strong>Додаткові програми.</strong> Якщо ви вирішите завантажити FFmpeg у налаштуваннях, Sweetch завантажить його з сайту видавця (gyan.dev) і звірить з опублікованою контрольною сумою. Якщо ви натиснете «Встановити» для іншої допоміжної програми (наприклад, LibreOffice чи Tesseract OCR), Sweetch відкриє диспетчер пакетів Windows (winget), який завантажить програму від її видавця.</li>
+</ul>
+<p>Жодних інших мережевих підключень немає. Sweetch самостійно не перевіряє оновлення: їх доставляє Microsoft Store.</p>
+
+<h2>5. Дані, що зберігаються на вашому пристрої</h2>
+<p>Sweetch зберігає таке лише на вашому комп’ютері й ніколи не надсилає нам:</p>
+<ul>
+  <li><strong>Налаштування</strong> (мова, тема, комбінації клавіш, шаблони, папки для спостереження) — у <code>%APPDATA%\Sweetch</code>.</li>
+  <li><strong>Журнал помилок</strong> (<code>%APPDATA%\Sweetch\log.txt</code>) фіксує неочікувані помилки для діагностики. Записи можуть містити назви чи шляхи файлів, пов’язаних із помилкою. Журнал нікуди не надсилається; його можна переглянути або видалити будь-коли.</li>
+  <li><strong>Завантажені допоміжні програми</strong> — у <code>%LOCALAPPDATA%\Sweetch\tools</code>.</li>
+  <li><strong>Знімки екрана й вкладення</strong>, які ви зберігаєте за допомогою Sweetch (наприклад, зображення з браузера чи вкладення з Outlook), — у <code>Downloads\Sweetch</code>.</li>
+</ul>
+<p>Видалення Sweetch видаляє саму програму. Щоб видалити налаштування та збережені елементи, видаліть указані вище папки.</p>
+
+<h2>6. Які можливості пристрою використовує Sweetch</h2>
+<ul>
+  <li><strong>Клавіатура й миша.</strong> Щоб відкривати меню, коли ви натискаєте Shift, Ctrl або Alt під час перетягування файлу, а також для комбінації клавіш, Sweetch під час роботи стежить за кнопками миші та цими клавішами. Програма не записує, не зберігає й не передає те, що ви друкуєте.</li>
+  <li><strong>Буфер обміну.</strong> Під час «Витягти текст» розпізнаний текст копіюється в буфер обміну. Sweetch читає буфер лише тоді, коли ви натискаєте її комбінацію клавіш, а у Провіднику нічого не виділено: тоді програма бере скопійовані файли або зображення (наприклад, знімок Win+Shift+S, який зберігає в <code>Downloads\Sweetch</code>), щоб ви могли їх конвертувати. В інший час буфер не відстежується.</li>
+  <li><strong>Провідник.</strong> Sweetch додає пункт «Sweetch…» у контекстне меню й читає файли, які ви вибираєте або перетягуєте.</li>
+  <li><strong>Поширення.</strong> Дія «Поділитися» відкриває стандартне вікно Windows, і файли потрапляють до програми чи людини, яку ви оберете.</li>
+  <li><strong>Автозапуск.</strong> Sweetch може запускатися разом із Windows, щоб меню було готове; це можна вимкнути в налаштуваннях Windows.</li>
+</ul>
+
+<h2>7. Передавання третім особам</h2>
+<p>Ми не продаємо, не здаємо в оренду, не передаємо й не поширюємо жодних даних, бо не отримуємо їх. Треті особи залучаються лише так, як описано в розділі 4, коли ви самі щось у них завантажуєте.</p>
+
+<h2>8. Діти</h2>
+<p>Sweetch не збирає персональних даних ні в кого, зокрема в дітей до 13 років (або відповідного віку у вашій країні).</p>
+
+<h2>9. Зміни політики</h2>
+<p>Якщо поводження Sweetch з даними зміниться, ми оновимо цю сторінку та дату набрання чинності до виходу нової версії.</p>
+
+<h2>10. Контакти</h2>
+<p>Питання щодо цієї політики: <a href="mailto:danil.ilniczkij@gmail.com">danil.ilniczkij@gmail.com</a>.</p>
+</section>
+
+</main>
+</body>
+</html>
